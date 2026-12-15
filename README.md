@@ -75,3 +75,4 @@ Yes. The denoiser pass applies to batch renders and animation frames, and output
 Chaos V-Ray is a trademark of Chaos Software. SketchUp is a trademark of Trimble Inc. This page describes the Windows 10 and Windows 11 edition of the plugin and references the product's public release history.
 
 <!-- m:c40efc9d32 -->
+
